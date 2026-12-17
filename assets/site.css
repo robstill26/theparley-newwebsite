@@ -233,7 +233,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .afa-video { width: 100%; border-radius: 12px; background: #102740; }
 .on-navy-deep:has(.afa-video) { background: #102740; }
 
-/* Governance build-up: teams, drivers, teams + process, teams + process + fetool */
+/* Governance build-up: teams, replaced by drivers, then + process, then + fetool */
 .build { position: relative; margin-top: 36px; }
 .build-label { font-weight: 700; font-size: 1.25rem; margin: 0 0 12px; min-height: 1.6em; }
 .build-stage { position: relative; width: min(100%, 900px); aspect-ratio: 67 / 40; margin: 0 auto; }
@@ -241,8 +241,8 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .l-teams, .l-drivers { left: 12.84%; top: 0; width: 68.66%; height: 100%; }
 .l-process { left: 0; top: 37.75%; width: 100%; height: 25%; transform: translateY(8px); }
 .l-tool { left: 41.6%; top: 40%; width: 16.72%; height: auto; transform: scale(.85); }
-.build[data-step="0"] .l-teams, .build[data-step="2"] .l-teams, .build[data-step="3"] .l-teams,
-.build[data-step="1"] .l-drivers,
+.build[data-step="0"] .l-teams,
+.build[data-step="1"] .l-drivers, .build[data-step="2"] .l-drivers, .build[data-step="3"] .l-drivers,
 .build[data-step="2"] .l-process, .build[data-step="3"] .l-process,
 .build[data-step="3"] .l-tool { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .build .layer { transition: none; } }
