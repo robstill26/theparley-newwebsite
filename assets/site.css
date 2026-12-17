@@ -246,11 +246,9 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   .btn { transition: none; }
 }
 
-.hero-video { width: 100%; height: auto; }
-.hero-fetool { padding: clamp(36px, 5vw, 64px) 0; }
-.hero-fetool .split { grid-template-columns: 0.85fr 1.15fr; gap: clamp(24px, 4vw, 48px); }
-.hero-fetool h1 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); }
-@media (max-width: 860px) { .hero-fetool .split { grid-template-columns: 1fr; } .hero-fetool .hero-video { order: -1; } }
+.hero-video { width: 100%; height: auto; max-width: 1040px; max-height: calc(100vh - 110px); object-fit: contain; margin: 0 auto; }
+.hero-fetool { padding: 16px 0 clamp(56px, 8vw, 96px); }
+.hero-fetool h1 { font-size: clamp(1.9rem, 3.6vw, 3rem); max-width: 22ch; }
 .afa-video { width: 100%; border-radius: 12px; background: #102740; }
 .on-navy-deep:has(.afa-video) { background: #102740; }
 
