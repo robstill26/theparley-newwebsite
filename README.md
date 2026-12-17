@@ -9,3 +9,5 @@ Static website for the parley Ltd, hosted on Cloudflare Pages (free plan).
 * Links to Single Source Works carry `utm_source=theparley` and a `utm_campaign` per placement.
 
 See [MIGRATION.md](MIGRATION.md) for moving the domain from Wix.
+
+**After editing `assets/site.css` or `assets/site.js`**, bump the `?v=` value on their links in every page, because browsers cache assets for a week.
