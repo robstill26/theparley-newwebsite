@@ -88,9 +88,9 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 }
 .nav a:hover { border-color: rgba(132, 60, 12, 0.35); }
 .nav a[aria-current="page"] { border-color: var(--brown); color: var(--brown); }
-.nav a.nav-fetool { padding: 2px 6px; margin-left: 4px; display: inline-flex; align-items: center; }
-.nav a.nav-fetool:hover { border-color: transparent; transform: translateY(-1px); }
-.nav-fetool img { height: 40px; width: auto; }
+.nav a.nav-fetool { padding: 8px 14px; margin-left: 6px; display: inline-flex; align-items: center; background: #22392c; border-radius: 12px; border: 0; height: 49px; transition: transform .15s ease, background .15s ease; }
+.nav a.nav-fetool:hover { background: #2d4a3a; transform: translateY(-1px); }
+.nav-fetool img { height: 33px; width: auto; }
 
 /* Single Source Works logo button, in that brand's own colours and type */
 @font-face { font-family: "Sora"; src: url("/assets/fonts/sora-latin-800-normal.woff2") format("woff2"); font-weight: 700 800; font-style: normal; font-display: swap; }
@@ -121,7 +121,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   }
   .nav.open { display: flex; }
   .nav a { padding: 12px 16px; }
-  .nav a.nav-fetool { margin: 6px 0 0 10px; }
+  .nav a.nav-fetool { margin: 6px 0 0 10px; align-self: flex-start; }
 }
 
 /* Hero */
