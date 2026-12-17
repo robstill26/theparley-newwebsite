@@ -7,7 +7,7 @@
   --cream-dim: #f3e9de;
   --brown: #843c0c;
   --orange: #d74000;
-  --gold: #c99a2e;
+  --brown-light: #dd8b55; /* logo brown, lightened for navy backgrounds */
   --ink: #16202b;
   --muted: #5b6672;
   --on-navy-muted: rgba(255, 248, 241, 0.74);
@@ -53,7 +53,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em;
   text-transform: uppercase; color: var(--brown); margin-bottom: 14px;
 }
-.on-navy .eyebrow, .on-navy-deep .eyebrow { color: var(--brown); }
+.on-navy .eyebrow, .on-navy-deep .eyebrow { color: var(--brown-light); }
 .lede { font-size: clamp(1.1rem, 1.6vw, 1.3rem); max-width: 60ch; }
 .on-navy .lede, .on-navy-deep .lede { color: var(--on-navy-muted); }
 .center { text-align: center; margin-inline: auto; }
@@ -118,7 +118,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   pointer-events: none;
 }
 .hero h1 { max-width: 20ch; }
-.hero h1 .accent, .quote b { color: var(--brown); }
+.hero h1 .accent, .quote b { color: var(--brown-light); }
 
 /* Grids and cards */
 .grid { display: grid; gap: 22px; }
@@ -136,7 +136,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .card h3 { margin-bottom: 0.6em; }
 .card p:last-child, .card ul:last-child { margin-bottom: 0; }
 .card .num { font-family: var(--font-mark); font-size: 1.2rem; color: var(--brown); display: block; margin-bottom: 10px; }
-.on-navy .card .num { color: var(--brown); }
+.on-navy .card .num { color: var(--brown-light); }
 .card ul { padding-left: 1.1em; margin: 0; }
 .card li { margin-bottom: 6px; }
 .on-navy .card p, .on-navy .card li { color: var(--on-navy-muted); }
@@ -144,7 +144,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .split { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
 @media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
 
-.stat { font-family: var(--font-mark); font-size: clamp(3rem, 7vw, 5rem); line-height: 1; color: var(--brown); }
+.stat { font-family: var(--font-mark); font-size: clamp(3rem, 7vw, 5rem); line-height: 1; color: var(--brown-light); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 22px; padding: 0; list-style: none; }
 .chips li { padding: 7px 14px; border-radius: 999px; border: 1px solid var(--navy-line); font-size: 0.92rem; }
 .chips-label { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--on-navy-muted); margin: 0; }
