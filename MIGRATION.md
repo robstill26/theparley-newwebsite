@@ -28,7 +28,7 @@ Email is the one thing that can break. Moving DNS without copying the Microsoft 
 3. Choose one of these:
    * **Connect to Git (recommended):** pick the GitHub repository, leave the build command empty, and set the output directory to `/`. Every change merged on GitHub then goes live automatically.
    * **Upload assets:** drag in the unzipped site folder. This is fine for a one-off, but you'll need to re-upload after every change.
-4. Name the project `theparley`. The site appears at `https://theparley.pages.dev`. This is the preview to check before anything changes on the domain.
+4. Name the project `theparley-newwebsite`. The site appears at `https://theparley-newwebsite.pages.dev`. This is the preview to check before anything changes on the domain.
 
 ## Step 2: Add the domain to Cloudflare DNS (still no change to the live site)
 
