@@ -246,7 +246,9 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   .btn { transition: none; }
 }
 
-.hero-video { width: 100%; height: auto; max-width: 1040px; max-height: calc(100vh - 110px); object-fit: contain; margin: 0 auto; }
+.video-frame { position: relative; width: fit-content; max-width: 100%; margin: 0 auto; line-height: 0; }
+.hero-video { display: block; width: min(100%, 1040px, calc((100vh - 110px) * 1.3964)); height: auto; margin: 0 auto; }
+.video-badge { position: absolute; top: 4%; right: 2%; width: clamp(84px, 14%, 150px); height: auto; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35)); }
 .hero-fetool { padding: 16px 0 clamp(56px, 8vw, 96px); }
 .hero-fetool h1 { font-size: clamp(1.9rem, 3.6vw, 3rem); max-width: 22ch; }
 .afa-video { width: 100%; border-radius: 12px; background: #102740; }
@@ -265,3 +267,4 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .build[data-step="2"] .l-process, .build[data-step="3"] .l-process,
 .build[data-step="3"] .l-tool { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .build .layer { transition: none; } }
+.hero-fetool::after { display: none; }
