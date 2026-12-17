@@ -76,8 +76,8 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 
 /* Header */
 .site-header {
-  position: sticky; top: 0; z-index: 50; background: rgba(255, 248, 241, 0.94);
-  backdrop-filter: blur(8px); border-bottom: 1px solid rgba(14, 40, 65, 0.08);
+  position: sticky; top: 0; z-index: 50; background: var(--cream);
+  border-bottom: 1px solid rgba(14, 40, 65, 0.08);
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; }
 .brand img { height: 42px; width: auto; }
@@ -127,7 +127,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 @media (max-width: 640px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
 
 .card {
-  background: #fff; border-radius: var(--radius); padding: 28px; border: 1px solid rgba(14, 40, 65, 0.08);
+  background: var(--cream); border-radius: var(--radius); padding: 28px; border: 1px solid rgba(14, 40, 65, 0.14);
   box-shadow: 0 1px 2px rgba(14, 40, 65, 0.04);
 }
 .on-navy .card, .on-navy-deep .card { background: rgba(255, 248, 241, 0.05); border-color: var(--navy-line); box-shadow: none; }
