@@ -240,7 +240,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .build .layer { position: absolute; opacity: 0; transition: opacity .6s ease, transform .6s ease; }
 .l-teams, .l-drivers { left: 12.84%; top: 0; width: 68.66%; height: 100%; }
 .l-process { left: 0; top: 37.75%; width: 100%; height: 25%; transform: translateY(8px); }
-.l-tool { left: 41.6%; top: 40%; width: 16.72%; height: auto; transform: scale(.85); }
+.l-tool { left: 38.5%; top: 39.2%; width: 16.72%; height: auto; transform: scale(.85); }
 .build[data-step="0"] .l-teams,
 .build[data-step="1"] .l-drivers, .build[data-step="2"] .l-drivers, .build[data-step="3"] .l-drivers,
 .build[data-step="2"] .l-process, .build[data-step="3"] .l-process,
