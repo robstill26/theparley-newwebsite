@@ -10,7 +10,7 @@
   --brown-light: #dd8b55; /* logo brown, lightened for navy backgrounds */
   --ink: #16202b;
   --muted: #5b6672;
-  --on-navy-muted: rgba(255, 248, 241, 0.74);
+  --on-navy-muted: var(--cream);
   --ssw-green: #22392c;
   --ssw-mint: #8fcb9b;
   --radius: 18px;
@@ -164,14 +164,14 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .ssw-inner { max-width: 640px; }
 .ssw .eyebrow { color: var(--ssw-mint); }
 .ssw h2 .mint { color: var(--ssw-mint); }
-.ssw p { color: rgba(255, 248, 241, 0.82); }
-.ssw ul { padding-left: 1.1em; color: rgba(255, 248, 241, 0.9); }
+.ssw p { color: var(--cream); }
+.ssw ul { padding-left: 1.1em; color: var(--cream); }
 .ssw li { margin-bottom: 4px; }
 @media (max-width: 860px) { .ssw::before { opacity: 0.18; } }
 
 .ssw-strip { background: var(--ssw-green); color: var(--cream); padding: 30px 0; }
 .ssw-strip .wrap { display: flex; flex-wrap: wrap; gap: 18px 28px; align-items: center; justify-content: space-between; }
-.ssw-strip p { margin: 0; max-width: 62ch; color: rgba(255, 248, 241, 0.88); }
+.ssw-strip p { margin: 0; max-width: 62ch; color: var(--cream); }
 .ssw-strip strong { color: var(--ssw-mint); }
 
 /* Media */
