@@ -66,8 +66,8 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   transition: transform .15s ease, background .15s ease, color .15s ease;
 }
 .btn:hover { transform: translateY(-1px); }
-.btn-primary { background: var(--orange); color: #fff; }
-.btn-primary:hover { background: #b83700; }
+.btn-primary { background: var(--brown); color: var(--cream); }
+.btn-primary:hover { background: #6b3009; }
 .btn-ghost { border-color: currentColor; }
 .btn-ssw { background: var(--ssw-mint); color: var(--ssw-green); }
 .btn-ssw:hover { background: #a6d9b0; }
