@@ -81,15 +81,9 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; }
 .brand img { height: 42px; width: auto; }
-.nav { display: flex; align-items: center; gap: 6px; }
-.nav a {
-  text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 9px 16px; border-radius: 999px;
-  color: var(--navy); border: 1.5px solid transparent;
-}
-.nav a:hover { border-color: rgba(132, 60, 12, 0.35); }
-.nav a[aria-current="page"] { border-color: var(--brown); color: var(--brown); }
-.nav a.nav-fetool { padding: 2px 6px; margin-left: 4px; display: inline-flex; align-items: center; }
-.nav a.nav-fetool:hover { border-color: transparent; transform: translateY(-1px); }
+.nav { display: flex; align-items: center; gap: clamp(10px, 2vw, 22px); }
+.nav a.nav-fetool { display: inline-flex; align-items: center; transition: transform .15s ease; }
+.nav a.nav-fetool:hover { transform: translateY(-1px); }
 .nav-fetool img { height: 40px; width: auto; }
 
 /* Single Source Works logo button, in that brand's own colours and type */
@@ -105,23 +99,13 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .ssw-mark { width: 30px; height: 30px; flex: none; }
 .ssw-logo .w { color: #8fcb9b; }
 .ssw-logo:hover { background: #2d4a3a; transform: translateY(-1px); }
-.nav-toggle { display: none; background: none; border: 0; padding: 8px; cursor: pointer; color: var(--navy); }
-.nav-toggle svg { width: 28px; height: 28px; }
 
-@media (max-width: 900px) {
-  .nav-toggle { display: block; order: 3; }
-  .ssw-logo { margin-left: auto; font-size: 13px; padding: 6px 10px; border-radius: 10px; }
-  .brand img { height: 34px; }
-  .ssw-mark { width: 22px; height: 22px; }
-  .site-header .wrap { gap: 10px; }
-  .nav {
-    position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch;
-    background: var(--cream); padding: 12px 20px 22px; border-bottom: 1px solid rgba(14, 40, 65, 0.1);
-    display: none;
-  }
-  .nav.open { display: flex; }
-  .nav a { padding: 12px 16px; }
-  .nav a.nav-fetool { margin: 6px 0 0 10px; }
+@media (max-width: 640px) {
+  .site-header .wrap { min-height: 64px; gap: 10px; }
+  .brand img { height: 30px; }
+  .nav-fetool img { height: 32px; }
+  .ssw-logo { font-size: 12px; padding: 6px 9px; border-radius: 10px; gap: 6px; }
+  .ssw-mark { width: 18px; height: 18px; }
 }
 
 /* Hero */
