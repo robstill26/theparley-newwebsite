@@ -106,6 +106,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   .nav-fetool img { height: 32px; }
   .ssw-logo { font-size: 12px; padding: 6px 9px; border-radius: 10px; gap: 6px; }
   .ssw-mark { width: 18px; height: 18px; }
+  .video-badge { height: 36px; padding: 4px 6px; border-radius: 8px; }
 }
 
 /* Hero */
@@ -231,10 +232,10 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 }
 
 .video-frame { position: relative; width: fit-content; max-width: 100%; margin: 0 auto; line-height: 0; }
-.hero-video { display: block; width: min(100%, 1040px, calc((100vh - 110px) * 1.3964)); height: auto; margin: 0 auto; }
+.hero-video { display: block; width: min(100%, 1040px, calc((100vh - 190px) * 1.3964)); height: auto; margin: 0 auto; }
 .video-badge { position: absolute; top: 4%; right: 2%; height: 52px; width: auto; padding: 6px 8px; background: var(--cream); border-radius: 12px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3); }
 .hero-fetool { padding: 16px 0 clamp(56px, 8vw, 96px); }
-.hero-fetool h1 { font-size: clamp(1.9rem, 3.6vw, 3rem); max-width: 22ch; }
+.hero-fetool h1.fetool-title { font-size: clamp(1.6rem, 3vw, 2.4rem); max-width: none; margin: 12px auto 16px; }
 .afa-video { width: 100%; border-radius: 12px; background: #102740; }
 .on-navy-deep:has(.afa-video) { background: #102740; }
 
