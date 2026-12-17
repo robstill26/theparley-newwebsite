@@ -81,7 +81,8 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: flex-start; gap: clamp(20px, 3vw, 40px); min-height: 76px; }
 .brand img { height: 42px; width: auto; }
-.nav { display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); }
+.nav { display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); flex: 1; }
+.nav .ssw-logo { margin-left: auto; }
 .nav a.nav-fetool { display: inline-flex; align-items: center; transition: transform .15s ease; }
 .nav a.nav-fetool:hover { transform: translateY(-1px); }
 .nav-fetool img { height: 40px; width: auto; }
@@ -90,7 +91,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 @font-face { font-family: "Sora"; src: url("/assets/fonts/sora-latin-800-normal.woff2") format("woff2"); font-weight: 700 800; font-style: normal; font-display: swap; }
 .ssw-logo {
   display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
-  background: #22392c; color: #f2efe6; padding: 8px 16px; border-radius: 12px;
+  background: #22392c; color: #f2efe6; padding: 8px 22px 8px 16px; border-radius: 999px;
   font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-weight: 700; font-size: 16px; line-height: 1.02; letter-spacing: -0.02em;
   transition: transform .15s ease, background .15s ease;
 }
@@ -104,7 +105,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   .site-header .wrap { min-height: 64px; gap: 10px; }
   .brand img { height: 30px; }
   .nav-fetool img { height: 32px; }
-  .ssw-logo { font-size: 12px; padding: 6px 9px; border-radius: 10px; gap: 6px; }
+  .ssw-logo { font-size: 12px; padding: 6px 14px 6px 10px; border-radius: 999px; gap: 6px; }
   .ssw-mark { width: 18px; height: 18px; }
   .video-badge { height: 36px; padding: 4px 6px; border-radius: 8px; }
 }
