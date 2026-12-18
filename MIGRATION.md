@@ -1,6 +1,15 @@
 # Moving theparley.co.uk from Wix to Cloudflare
 
-Step 1 is done (the site is live at https://theparley-newwebsite.pages.dev). Wix stays live until step 4.
+**Steps 1 to 4 were completed on 18 Dec 2026.** www.theparley.co.uk now serves the new site from Cloudflare Pages, theparley.co.uk redirects to www, and email was tested and works.
+
+Final state:
+
+* Nameservers (set in IONOS): `dexter.ns.cloudflare.com`, `maleah.ns.cloudflare.com`. To undo, put back `ns12.wixdns.net` and `ns13.wixdns.net`.
+* Cloudflare DNS: `@` and `www` are CNAMEs to `theparley-newwebsite.pages.dev` (proxied), plus MX, SPF and `autodiscover` for Microsoft 365 (DNS only).
+* Pages custom domains: `theparley.co.uk` and `www.theparley.co.uk`, both active with SSL.
+* Redirect rule "root to www": `https://theparley.co.uk/*` goes to `https://www.theparley.co.uk/${1}` (301, query string kept).
+
+Still to do: step 5 (cancel Wix Premium after about a week).
 
 ## What you have today (DNS re-checked 18 Dec 2026)
 
