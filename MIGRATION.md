@@ -1,8 +1,8 @@
 # Moving theparley.co.uk from Wix to Cloudflare
 
-Nothing in this guide has been done yet. Wix stays live until step 4.
+Step 1 is done (the site is live at https://theparley-newwebsite.pages.dev). Wix stays live until step 4.
 
-## What you have today (checked 17 Dec 2026)
+## What you have today (DNS re-checked 18 Dec 2026)
 
 | Thing | Where it is now |
 |---|---|
@@ -39,6 +39,11 @@ Email is the one thing that can break. Moving DNS without copying the Microsoft 
 |---|---|---|---|
 | MX | @ | theparley-co-uk.mail.protection.outlook.com (priority 0) | DNS only |
 | TXT | @ | v=spf1 include:spf.protection.outlook.com -all | n/a |
+
+   These are the only email records that exist today (checked on 18 Dec 2026). Microsoft also recommends this one, which helps Outlook set itself up; it's safe to add:
+
+| Type | Name | Content | Proxy |
+|---|---|---|---|
 | CNAME | autodiscover | autodiscover.outlook.com | DNS only |
 
    Also copy any other TXT records shown in Wix > Domains > Manage DNS records (for example an `MS=` verification record). Use Wix's **Export DNS records** button so nothing is missed. Delete the Wix A records and the `www` CNAME (`cdn3.wixdns.net`) that Cloudflare imports.
@@ -47,6 +52,8 @@ Email is the one thing that can break. Moving DNS without copying the Microsoft 
 ## Step 3: Connect the domain to the Pages project
 
 In the Pages project, go to **Custom domains > Set up a domain** and add both `theparley.co.uk` and `www.theparley.co.uk`. Cloudflare creates the records once the nameservers switch over in step 4.
+
+The site's main address is `https://www.theparley.co.uk` (the canonical tags and sitemap use it). To send `theparley.co.uk` to it, go to the domain in Cloudflare > **Rules > Redirect Rules > Create rule** and pick the template **Redirect from root to WWW** (301, keep the path and query string).
 
 ## Step 4: The swap (best done on a quiet day)
 
