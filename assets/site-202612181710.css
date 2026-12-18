@@ -252,14 +252,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .build[data-step="2"] .l-process, .build[data-step="3"] .l-process,
 .build[data-step="3"] .l-tool { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .build .layer { transition: none; } }
-.hero-fetool::after { display: none; } /* the video's navy box would cut the sphere; it sits on the governance section instead */
-.has-sphere { position: relative; overflow: hidden; }
-.has-sphere::after {
-  content: ""; position: absolute; right: -180px; top: -160px; width: 560px; height: 560px; border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, rgba(132, 60, 12, 0.35), rgba(132, 60, 12, 0.08) 60%, transparent 70%);
-  pointer-events: none;
-}
-.has-sphere > .wrap { position: relative; z-index: 1; }
+.hero-fetool::after { z-index: 2; mix-blend-mode: screen; } /* screen-blends over the video so its navy box doesn't cut the glow */
 
 /* Home: Single Source Works feature */
 .ssw-feature { padding: clamp(64px, 9vw, 120px) 0; }
