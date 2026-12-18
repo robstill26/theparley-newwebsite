@@ -9,7 +9,7 @@ Final state:
 * Pages custom domains: `theparley.co.uk` and `www.theparley.co.uk`, both active with SSL.
 * Redirect rule "root to www": `https://theparley.co.uk/*` goes to `https://www.theparley.co.uk/${1}` (301, query string kept).
 
-Still to do: step 5 (cancel Wix Premium after about a week).
+Wix: auto-renew on the Premium Plan (Light) was turned off on 18 Dec 2026, so it lapses on 7 Jan 2027 with no further payment. A screenshot is saved in the project files as `wix-auto-renew-off-2026-12-18.png`.
 
 ## What you have today (DNS re-checked 18 Dec 2026)
 
