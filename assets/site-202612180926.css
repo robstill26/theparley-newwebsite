@@ -7,7 +7,7 @@
   --cream-dim: #f3e9de;
   --brown: #843c0c;
   --orange: #d74000;
-  --brown-light: #dd8b55; /* logo brown, lightened for navy backgrounds */
+  --brown-light: #843c0c; /* PREVIEW: exact logo brown. Previous lighter value: #dd8b55 */
   --ink: #16202b;
   --muted: #5b6672;
   --on-navy-muted: var(--cream);
