@@ -6,7 +6,7 @@ Step 1 is done (the site is live at https://theparley-newwebsite.pages.dev). Wix
 
 | Thing | Where it is now |
 |---|---|
-| Domain registration | **IONOS** is the registrar (Nominet record). Expires 13 Sep 2027. It was bought either in your own IONOS account or through Wix, which uses a partner. Check Wix > Domains: if it says "Purchased from Wix", Wix manages it; if it says "Connected", you manage it at IONOS. |
+| Domain registration | **IONOS**, in Rob's own IONOS account (Wix shows the domain as "Connected", confirmed 18 Dec 2026). Expires 13 Sep 2027. The nameserver change in step 4 is made in IONOS. |
 | DNS (nameservers) | Wix: `ns12.wixdns.net`, `ns13.wixdns.net` |
 | Website | Wix |
 | Email (rob@theparley.co.uk) | **Microsoft 365.** Only the DNS lives at Wix: MX `theparley-co-uk.mail.protection.outlook.com` and SPF `v=spf1 include:spf.protection.outlook.com -all` |
