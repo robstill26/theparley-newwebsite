@@ -85,7 +85,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .nav .ssw-logo { margin-left: auto; }
 .nav a.nav-fetool { display: inline-flex; align-items: center; transition: transform .15s ease; }
 .nav a.nav-fetool:hover { transform: translateY(-1px); }
-.nav-fetool img { height: 40px; width: auto; }
+.nav-fetool img { height: 58px; width: auto; }
 
 /* Single Source Works logo button, in that brand's own colours and type */
 @font-face { font-family: "Sora"; src: url("/assets/fonts/sora-latin-800-normal.woff2") format("woff2"); font-weight: 700 800; font-style: normal; font-display: swap; }
@@ -104,7 +104,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 @media (max-width: 640px) {
   .site-header .wrap { min-height: 64px; gap: 10px; }
   .brand img { height: 30px; }
-  .nav-fetool img { height: 32px; }
+  .nav-fetool img { height: 44px; }
   .ssw-logo { font-size: 12px; padding: 6px 14px 6px 10px; border-radius: 999px; gap: 6px; }
   .ssw-mark { width: 18px; height: 18px; }
   .video-badge { height: 36px; padding: 4px 6px; border-radius: 8px; }
