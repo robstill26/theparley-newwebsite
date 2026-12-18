@@ -268,3 +268,13 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .ssw-pillar strong { font-family: Sora, ui-sans-serif, system-ui, sans-serif; color: var(--ssw-mint); font-size: 1.15rem; }
 .ssw-pillar span { font-size: 0.95rem; }
 .clients-intro { margin: 48px auto 0; max-width: 70ch; text-align: center; }
+
+/* Home hero with Single Source Works callout */
+.hero-split { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: center; position: relative; z-index: 1; }
+@media (max-width: 900px) { .hero-split { grid-template-columns: 1fr; } }
+.ssw-callout { background: var(--ssw-green); border: 1px solid rgba(143, 203, 155, 0.35); border-radius: 22px; padding: clamp(24px, 3vw, 34px); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3); }
+.ssw-callout .ssw-wordmark { font-size: clamp(2rem, 4vw, 2.8rem); margin: 12px 0 14px; }
+.ssw-callout p { color: var(--cream); margin-bottom: 18px; }
+.callout-tag { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ssw-mint); }
+.callout-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.callout-more { color: var(--ssw-mint); font-weight: 600; font-size: 0.95rem; }
