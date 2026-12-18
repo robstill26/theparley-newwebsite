@@ -301,3 +301,20 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .ssw-pillar--workbench[open] .ssw-expand::after { content: "\2212"; }
 .ssw-pillar--workbench .ssw-subtools { border-top: 0; margin-top: 8px; padding-top: 4px; }
 .ssw-pillar--workbench summary:focus-visible { outline: 2px solid var(--ssw-mint); outline-offset: 4px; border-radius: 8px; }
+
+/* Founder bio (home) */
+.founder { display: grid; grid-template-columns: 240px 1fr; gap: clamp(24px, 4vw, 48px); margin-top: 56px; padding: clamp(24px, 4vw, 40px); background: var(--cream); border: 1px solid rgba(14, 40, 65, 0.14); border-radius: var(--radius); }
+.founder-id { display: flex; flex-direction: column; gap: 16px; }
+.founder-mono { display: grid; place-items: center; width: 88px; height: 88px; border-radius: 50%; background: var(--navy); color: var(--cream); font-weight: 700; font-size: 1.6rem; letter-spacing: 0.04em; }
+.founder-id h3 { margin: 0; }
+.founder-role { margin: 4px 0 8px; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.75; }
+.founder-link { color: var(--brown); font-weight: 600; text-decoration: none; }
+.founder-link:hover { text-decoration: underline; }
+.founder-bio p { margin: 12px 0 0; }
+.founder-bio .eyebrow { display: block; }
+.works-with { margin: 56px 0 0; text-align: center; }
+@media (max-width: 760px) {
+  .founder { grid-template-columns: 1fr; }
+  .founder-id { flex-direction: row; align-items: center; }
+  .founder-mono { width: 64px; height: 64px; font-size: 1.2rem; flex: none; }
+}
