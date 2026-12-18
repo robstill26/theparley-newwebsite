@@ -1,7 +1,7 @@
 /* the parley — site styles */
 :root {
-  --navy: #0e2841;
-  --navy-deep: #091c2e;
+  --navy: #1f2a36;
+  --navy-deep: #161e27;
   --navy-line: rgba(255, 248, 241, 0.14);
   --cream: #fff8f1;
   --cream-dim: #f3e9de;
@@ -77,7 +77,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 50; background: var(--cream);
-  border-bottom: 1px solid rgba(14, 40, 65, 0.08);
+  border-bottom: 1px solid rgba(31, 42, 54, 0.08);
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: flex-start; gap: clamp(20px, 3vw, 40px); min-height: 76px; }
 .brand img { height: 42px; width: auto; }
@@ -129,8 +129,8 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 @media (max-width: 640px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
 
 .card {
-  background: var(--cream); border-radius: var(--radius); padding: 28px; border: 1px solid rgba(14, 40, 65, 0.14);
-  box-shadow: 0 1px 2px rgba(14, 40, 65, 0.04);
+  background: var(--cream); border-radius: var(--radius); padding: 28px; border: 1px solid rgba(31, 42, 54, 0.14);
+  box-shadow: 0 1px 2px rgba(31, 42, 54, 0.04);
 }
 .on-navy .card, .on-navy-deep .card { background: rgba(255, 248, 241, 0.05); border-color: var(--navy-line); box-shadow: none; }
 .card h3 { margin-bottom: 0.6em; }
@@ -191,10 +191,10 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .slide img.plain { background: transparent; }
 .carousel-btn {
   position: absolute; top: 45%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%;
-  border: 1.5px solid var(--navy-line); background: rgba(9, 28, 46, 0.6); color: var(--cream); cursor: pointer;
+  border: 1.5px solid var(--navy-line); background: rgba(22, 30, 39, 0.6); color: var(--cream); cursor: pointer;
   display: grid; place-items: center; font-size: 1.3rem;
 }
-.carousel-btn:hover { background: rgba(9, 28, 46, 0.9); }
+.carousel-btn:hover { background: rgba(22, 30, 39, 0.9); }
 .carousel-btn.prev { left: 0; }
 .carousel-btn.next { right: 0; }
 .carousel-dots { display: flex; justify-content: center; gap: 10px; margin-top: 20px; }
@@ -237,8 +237,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .video-badge { position: absolute; top: 4%; right: 2%; height: 52px; width: auto; padding: 6px 8px; background: var(--cream); border-radius: 12px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3); }
 .hero-fetool { padding: 16px 0 clamp(56px, 8vw, 96px); }
 .hero-fetool h1.fetool-title { font-size: clamp(1.6rem, 3vw, 2.4rem); max-width: none; margin: 12px auto 16px; }
-.afa-video { width: 100%; border-radius: 12px; background: #102740; }
-.on-navy-deep:has(.afa-video) { background: #102740; }
+.afa-video { width: 100%; border-radius: 12px; background: var(--navy-deep); }
 
 /* Governance build-up: teams, replaced by drivers, then + process, then + fetool */
 .build { position: relative; margin-top: 36px; }
@@ -303,7 +302,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .ssw-pillar--workbench summary:focus-visible { outline: 2px solid var(--ssw-mint); outline-offset: 4px; border-radius: 8px; }
 
 /* Founder bio (home) */
-.founder { display: grid; grid-template-columns: 240px 1fr; gap: clamp(24px, 4vw, 48px); margin-top: 56px; padding: clamp(24px, 4vw, 40px); background: var(--cream); border: 1px solid rgba(14, 40, 65, 0.14); border-radius: var(--radius); }
+.founder { display: grid; grid-template-columns: 240px 1fr; gap: clamp(24px, 4vw, 48px); margin-top: 56px; padding: clamp(24px, 4vw, 40px); background: var(--cream); border: 1px solid rgba(31, 42, 54, 0.14); border-radius: var(--radius); }
 .founder-id { display: flex; flex-direction: column; gap: 16px; }
 .founder-mono { display: grid; place-items: center; width: 88px; height: 88px; border-radius: 50%; background: var(--navy); color: var(--cream); font-weight: 700; font-size: 1.6rem; letter-spacing: 0.04em; }
 .founder-id h3 { margin: 0; }
