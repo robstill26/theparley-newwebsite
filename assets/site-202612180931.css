@@ -257,6 +257,8 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 /* Home: Single Source Works feature */
 .ssw-feature { padding: clamp(64px, 9vw, 120px) 0; }
 .ssw-feature .ssw-inner { max-width: 860px; }
+/* Keep the background diamond fixed when the workbench tools expand */
+.ssw-feature::before { top: 160px; transform: rotate(45deg); }
 .ssw-wordmark { font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-weight: 700; font-size: clamp(2.4rem, 6vw, 4rem); line-height: .95; letter-spacing: -0.03em; margin: 4px 0 22px; display: flex; flex-direction: column; color: #f2efe6; }
 .ssw-wordmark .w { color: var(--ssw-mint); }
 .ssw-feature h2 { font-size: clamp(1.4rem, 2.6vw, 2rem); }
