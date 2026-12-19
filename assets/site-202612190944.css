@@ -261,8 +261,8 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .ssw-feature::before { top: 160px; transform: rotate(45deg); }
 .ssw-wordmark { font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-weight: 700; font-size: clamp(2.4rem, 6vw, 4rem); line-height: .95; letter-spacing: -0.03em; margin: 4px 0 22px; display: flex; flex-direction: column; color: #f2efe6; }
 .ssw-wordmark .w { color: var(--ssw-mint); }
-.ssw a.ssw-inline { color: var(--ssw-mint); text-decoration: underline; text-underline-offset: 3px; }
-.ssw a.ssw-inline:hover { color: var(--cream); }
+.ssw a.ssw-inline, .ssw-strip a.ssw-inline { color: var(--ssw-mint); text-decoration: underline; text-underline-offset: 3px; }
+.ssw a.ssw-inline:hover, .ssw-strip a.ssw-inline:hover { color: var(--cream); }
 .ssw-wordmark a { display: flex; flex-direction: column; color: inherit; text-decoration: none; width: fit-content; transition: opacity .15s ease; }
 .ssw-wordmark a:hover { opacity: 0.85; }
 .ssw-wordmark a:focus-visible { outline: 2px solid var(--ssw-mint); outline-offset: 6px; border-radius: 6px; }
